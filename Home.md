@@ -159,3 +159,7 @@ public class Doctor extends Person {
         currentAppointments.add(appointment);
     }
 }
+
+## Conclusion
+
+The Doc-Connect Healthcare Application is a testament to the power and flexibility of object-oriented programming. By leveraging inheritance, abstraction, polymorphism, and encapsulation, the application provides a scalable and maintainable solution for managing healthcare interactions. This project highlights the proficiency in OOP concepts and their application in real-world scenarios. The features and design principles ensure that the Doc-Connect Healthcare Application is not only functional but also adaptable to future needs and enhancements.
